@@ -353,8 +353,9 @@ for (const [x, y, tilt] of [[516, 946, 0.6], [902, 946, -0.4], [958, 820, 0.9]] 
   line(x - 10, y - 6, x + 10, y + 6, 4, coffeeShine);
 }
 
-// a few innocent sparkles in the sunbeam
-for (const [x, y, s] of [[676, 300, 16], [716, 420, 12], [196, 560, 13]] as const) {
+// a few innocent sparkles in the sunbeam (and one twinkling off the halo)
+for (const [x, y, s] of [[676, 300, 16], [716, 420, 12], [196, 560, 13],
+                         [516, 104, 11]] as const) {
   polygon([[x, y - s], [x + s * 0.28, y - s * 0.28], [x + s, y],
            [x + s * 0.28, y + s * 0.28], [x, y + s],
            [x - s * 0.28, y + s * 0.28], [x - s, y],
